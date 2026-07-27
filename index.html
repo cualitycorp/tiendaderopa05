@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CARMON — Tienda deportiva" />
+    <meta property="og:description" content="Ropa y calzado para romper tus límites." />
+    <meta property="og:image" content="assets/carmon-social-meta-v2.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1464" />
+    <meta property="og:image:height" content="1078" />
+    <meta property="og:image:alt" content="CARMON — Rompe tus límites" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CARMON — Tienda deportiva" />
+    <meta name="twitter:description" content="Ropa y calzado para romper tus límites." />
+    <meta name="twitter:image" content="assets/carmon-social-meta-v2.png" />
+    <meta name="description" content="CARMON — ropa y calzado para superar tus límites." />
+    <title>CARMON — Tienda deportiva</title>
+    <link rel="icon" type="image/png" href="favicon-carmon.png?v=2" />
+    <link rel="shortcut icon" type="image/png" href="favicon-carmon.png?v=2" />
+    <link rel="apple-touch-icon" href="favicon-carmon.png?v=2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="utility-bar">
+      <span>Envío gratis desde $1,500 MXN</span>
+      <div>
+        <a href="#">Buscador de tiendas</a>
+        <a href="#">Ayuda</a>
+        <a href="#">Pedidos y devoluciones</a>
+        <a href="#">Tarjetas de regalo</a>
+        <a href="#">Únete al club</a>
+      </div>
+    </div>
+
+    <header class="header">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
+      <a class="logo" href="#"><img src="assets/carmon-logo.svg" alt="" /> CARMON</a>
+      <nav class="nav" id="navigation" aria-label="Navegación principal">
+        <a href="#productos" data-catalog-filter="mujer">Mujer</a>
+        <a href="#productos" data-catalog-filter="hombre">Hombre</a>
+        <a href="#productos" data-catalog-filter="ninos">Niños</a>
+        <a class="trends-link" href="#novedades"><span>♨</span> Tendencias</a>
+        <a href="#productos" data-catalog-filter="deportes">Deportes</a>
+        <a class="sale-link" href="#productos" data-catalog-filter="all">Hasta 40% off</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box">
+          <span class="sr-only">Buscar productos</span>
+          <input type="search" placeholder="Buscar" />
+          <span aria-hidden="true">⌕</span>
+        </label>
+        <button class="icon-button account-button" aria-label="Mi cuenta">
+          <svg class="profile-icon" viewBox="0 0 28 28" aria-hidden="true">
+            <circle cx="14" cy="8" r="4.5"></circle>
+            <path d="M4.5 25v-2.2c0-5.25 4.25-9.5 9.5-9.5s9.5 4.25 9.5 9.5V25"></path>
+          </svg>
+          <span class="profile-badge" aria-label="1 notificación">1</span>
+        </button>
+        <button class="favorite-header" id="favoritesButton" type="button" aria-label="Abrir favoritos">
+          <svg class="header-heart-icon" viewBox="0 0 28 28" aria-hidden="true">
+            <path d="M14 24.2 4.1 14.6A6.45 6.45 0 0 1 13.2 5.5L14 6.3l.8-.8a6.45 6.45 0 0 1 9.1 9.1Z"></path>
+          </svg>
+          <small class="sr-only" id="favoritesCount">0</small>
+        </button>
+        <button class="cart-button" id="cartButton" type="button" aria-label="Abrir bolsa">
+          <svg class="bag-icon" viewBox="0 0 28 28" aria-hidden="true">
+            <path d="M5 9.5h18v15H5z"></path>
+            <path d="M9.5 10V7a4.5 4.5 0 0 1 9 0v3"></path>
+          </svg>
+          <span id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="novedades">
+        <div class="hero-copy">
+          <p class="eyebrow">Nueva colección · Running 2026</p>
+          <h1>ROMPE<br /><em>TUS LÍMITES.</em></h1>
+          <p class="hero-text">
+            Diseñado para quienes nunca se detienen. Tecnología, ligereza y
+            comodidad para llegar más lejos en cada entrenamiento.
+          </p>
+          <a class="primary-button" href="#productos">Comprar ahora <span>→</span></a>
+          <div class="hero-notes">
+            <span>Máximo rendimiento</span>
+            <span>30 días para probarlo</span>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/carmon-hero.png" alt="Atleta Carmon corriendo en una pista" />
+          <span class="image-label">01 / VELOCIDAD</span>
+        </div>
+      </section>
+
+      <section class="collection-strip" id="coleccion">
+        <p>Corre más rápido</p><span>●</span>
+        <p>Entrena más fuerte</p><span>●</span>
+        <p>Llega más lejos</p><span>●</span>
+        <p>Todo empieza hoy</p>
+      </section>
+
+      <section class="products-section" id="productos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Equipo para moverte</p>
+            <h2>LOS FAVORITOS</h2>
+          </div>
+          <div class="category-filters" role="group" aria-label="Filtrar productos por tipo">
+            <button type="button" data-category-filter="calzado">Calzado</button>
+            <button type="button" data-category-filter="ropa-casual">Ropa normal</button>
+            <button type="button" data-category-filter="accesorios">Accesorios</button>
+            <button type="button" data-category-filter="deportes">Deportes</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card shoe-card" data-category="calzado hombre deportes" data-shoe="apex">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver detalles y más fotos de Carmon Apex">
+              <span class="tag">Nuevo</span>
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-sprite product-one" src="assets/carmon-products.png" alt="Tenis deportivos azules Carmon Apex con logo Carmon" />
+              <button class="quick-add" data-name="Carmon Apex">Agregar a la bolsa</button>
+            </div>
+            <div class="product-info">
+              <div><h3>CARMON APEX</h3><p>Running avanzado · 3 colores</p></div>
+              <strong>$2,799</strong>
+            </div>
+          </article>
+
+          <article class="product-card configurable-card" data-category="ropa ropa-deportiva hombre deportes" data-product="aero-dry">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver opciones de talla y color de Playera Aero Dry">
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-sprite product-two" src="assets/carmon-products.png" alt="Playera deportiva negra Carmon con logo Carmon" />
+              <button class="quick-add" data-name="Playera Aero Dry">Elegir talla y color</button>
+            </div>
+            <div class="product-info">
+              <div><h3>PLAYERA AERO DRY</h3><p>Entrenamiento · Tejido transpirable</p></div>
+              <strong>$799</strong>
+            </div>
+          </article>
+
+          <article class="product-card shoe-card" data-category="calzado mujer deportes" data-shoe="air">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver detalles y más fotos de Carmon Air">
+              <span class="tag dark">Bestseller</span>
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-sprite product-three" src="assets/carmon-products.png" alt="Tenis deportivos verdes Carmon Air con logo Carmon" />
+              <button class="quick-add" data-name="Carmon Air">Agregar a la bolsa</button>
+            </div>
+            <div class="product-info">
+              <div><h3>CARMON AIR</h3><p>Calzado urbano · Amortiguación ligera</p></div>
+              <strong>$2,199</strong>
+            </div>
+          </article>
+
+          <article class="product-card configurable-card" data-category="ropa ropa-deportiva hombre deportes" data-product="short-pro">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver opciones de talla y color de Short Pro Flex">
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-sprite product-four" src="assets/carmon-products.png" alt="Short deportivo negro Carmon con logo Carmon" />
+              <button class="quick-add" data-name="Short Pro Flex">Elegir talla y color</button>
+            </div>
+            <div class="product-info">
+              <div><h3>SHORT PRO FLEX</h3><p>Training · Libertad de movimiento</p></div>
+              <strong>$949</strong>
+            </div>
+          </article>
+
+          <article class="product-card configurable-card hidden" data-category="ropa ropa-casual hombre" data-exclusive-filter="hombre" data-product="cm-street">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver opciones de talla y color de Playera CM Street">
+              <span class="tag">Nuevo</span>
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-photo" src="assets/playera-cm-street.png" alt="Playera deportiva blanca de manga larga Carmon con iniciales CM y personaje urbano" />
+              <button class="quick-add" data-name="Playera CM Street">Elegir talla y color</button>
+            </div>
+            <div class="product-info">
+              <div><h3>PLAYERA CM STREET</h3><p>Manga larga · Tallas S, M y L</p></div>
+              <strong>$999</strong>
+            </div>
+          </article>
+
+          <article class="product-card configurable-card hidden" data-category="ropa ropa-deportiva mujer deportes" data-exclusive-filter="mujer" data-product="falda-pleat">
+            <div class="product-image" role="button" tabindex="0" aria-label="Ver opciones de talla y color de Falda Carmon Pleat">
+              <span class="tag">Nuevo</span>
+              <button class="favorite" aria-label="Agregar a favoritos">♡</button>
+              <img class="product-photo" src="assets/falda-carmon-pleat.png" alt="Falda negra plisada Carmon para mujer" />
+              <button class="quick-add" data-name="Falda Carmon Pleat">Elegir talla y color</button>
+            </div>
+            <div class="product-info">
+              <div><h3>FALDA CARMON PLEAT</h3><p>Plisada · Comodidad y movimiento</p></div>
+              <strong>$899</strong>
+            </div>
+          </article>
+        </div>
+        <p class="empty-catalog" id="emptyCatalog">No hay productos en esta categoría por el momento.</p>
+      </section>
+
+      <section class="manifesto">
+        <p class="eyebrow">Movimiento sin excusas</p>
+        <p class="manifesto-text">NO ESPERES EL MOMENTO.<br /><em>CRÉALO.</em></p>
+        <a href="#productos">Encuentra tu equipo →</a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo footer-logo" href="#"><img src="assets/carmon-logo.svg" alt="" /> CARMON</a>
+      <p>Rendimiento para todos los días.</p>
+      <nav class="social-links" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TikTok</a>
+        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
+      </nav>
+      <p>© 2026 Carmon Sports</p>
+    </footer>
+
+    <section class="product-modal" id="productModal" aria-hidden="true" aria-labelledby="detailName">
+      <button class="detail-close" id="closeProduct" type="button" aria-label="Cerrar detalles">×</button>
+      <div class="detail-gallery">
+        <div class="detail-main-image" id="detailMainImage">
+          <img id="galleryImage" class="gallery-sprite gallery-red-one" src="assets/carmon-shoe-angles.png" alt="" />
+          <span class="detail-view-label" id="viewLabel">Vista lateral</span>
+        </div>
+        <div class="detail-thumbnails" id="detailThumbnails" aria-label="Ángulos del producto">
+          <button class="detail-thumb active" type="button" data-view="one" aria-label="Vista lateral">
+            <span class="thumb-frame"><img class="gallery-sprite gallery-red-one" src="assets/carmon-shoe-angles.png" alt="" /></span>
+          </button>
+          <button class="detail-thumb" type="button" data-view="two" aria-label="Vista trasera">
+            <span class="thumb-frame"><img class="gallery-sprite gallery-red-two" src="assets/carmon-shoe-angles.png" alt="" /></span>
+          </button>
+          <button class="detail-thumb" type="button" data-view="three" aria-label="Vista superior">
+            <span class="thumb-frame"><img class="gallery-sprite gallery-red-three" src="assets/carmon-shoe-angles.png" alt="" /></span>
+          </button>
+        </div>
+      </div>
+      <div class="detail-content">
+        <p class="eyebrow" id="detailEyebrow">Calzado de running</p>
+        <h2 id="detailName">CARMON APEX</h2>
+        <div class="detail-price" id="detailPrice">$2,799</div>
+        <p id="detailDescription">Propulsión avanzada y estabilidad para superar tu mejor marca.</p>
+        <div class="detail-divider"></div>
+        <div class="color-heading">
+          <strong>Selecciona el color</strong>
+          <span id="selectedColorName">Azul cobalto</span>
+        </div>
+        <div class="color-options" id="colorOptions" role="group" aria-label="Seleccionar color"></div>
+        <div class="detail-divider compact"></div>
+        <div class="size-heading"><strong>Selecciona tu talla</strong><span>Guía de tallas</span></div>
+        <div class="sizes" id="detailSizes" role="group" aria-label="Seleccionar talla">
+          <button type="button">25</button><button type="button">25.5</button>
+          <button type="button">26</button><button type="button">26.5</button>
+          <button type="button">27</button><button type="button">27.5</button>
+          <button type="button">28</button><button type="button">29</button>
+        </div>
+        <button class="detail-add" id="detailAdd" type="button">Agregar a la bolsa</button>
+        <div class="detail-benefits">
+          <span>✓ Envío gratis</span><span>✓ 30 días para probarlos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-modal" id="accountModal" aria-hidden="true" aria-labelledby="accountTitle">
+      <button class="detail-close" id="closeAccount" type="button" aria-label="Cerrar registro">×</button>
+      <div class="account-visual">
+        <img src="assets/carmon-hero.png" alt="Atleta de la comunidad Carmon" />
+        <div>
+          <span>CLUB CARMON</span>
+          <strong>PRIMERO EN<br />LA LÍNEA.</strong>
+        </div>
+      </div>
+      <div class="account-content">
+        <p class="eyebrow">Únete a la comunidad</p>
+        <h2 id="accountTitle">CREA TU CUENTA</h2>
+        <p>Recibe antes que nadie lanzamientos, reposiciones y descuentos exclusivos.</p>
+        <form id="registerForm" novalidate>
+          <label>
+            <span>Nombre</span>
+            <input id="registerName" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+          </label>
+          <label>
+            <span>Correo electrónico</span>
+            <input id="registerEmail" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required />
+          </label>
+          <fieldset>
+            <legend>Quiero recibir notificaciones sobre:</legend>
+            <label class="check-option">
+              <input id="notifyDiscounts" type="checkbox" checked />
+              <span><strong>Descuentos y promociones</strong><small>Ofertas exclusivas para miembros.</small></span>
+            </label>
+            <label class="check-option">
+              <input id="notifyStock" type="checkbox" checked />
+              <span><strong>Nuevo stock y lanzamientos</strong><small>Avisos cuando lleguen productos nuevos.</small></span>
+            </label>
+          </fieldset>
+          <p class="form-error" id="registerError" role="alert"></p>
+          <button class="register-submit" type="submit">Crear mi cuenta</button>
+          <small class="privacy-note">Puedes cambiar tus preferencias cuando quieras.</small>
+        </form>
+        <div class="account-success" id="accountSuccess">
+          <span>✓</span>
+          <h3>¡YA ERES PARTE DEL CLUB!</h3>
+          <p id="successMessage"></p>
+          <button id="editPreferences" type="button">Editar preferencias</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="favorites-panel" id="favoritesPanel" aria-hidden="true">
+      <div class="cart-header">
+        <div>
+          <p class="panel-eyebrow">Tu selección</p>
+          <h2>Favoritos</h2>
+        </div>
+        <button class="icon-button" id="closeFavorites" aria-label="Cerrar favoritos">×</button>
+      </div>
+      <div id="favoriteItems" class="favorite-items">
+        <p class="empty-message">Aún no tienes productos favoritos.</p>
+      </div>
+      <a class="favorites-shop" href="#productos" id="favoritesShop">Seguir explorando</a>
+    </aside>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Tu bolsa</h2>
+        <button class="icon-button" id="closeCart" aria-label="Cerrar bolsa">×</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <p class="empty-message">Tu bolsa está vacía.</p>
+      </div>
+      <button class="checkout-button">Finalizar compra</button>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
